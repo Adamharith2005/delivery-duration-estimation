@@ -94,5 +94,38 @@
       "F1": 0.626,
       "ROC-AUC": 0.813
     }
+  },
+  "risk_levels": {
+    "low_below": 0.4816092252731323,
+    "high_from": 0.7582046985626221,
+    "high_cut_rule": "lowest threshold with validation precision >= 0.6"
+  },
+  "feature_labels": {
+    "orders_per_dasher": "Orders per rider",
+    "busy_ratio": "Busy-rider ratio",
+    "available_dashers": "Available riders",
+    "total_onshift_dashers": "Riders on shift",
+    "total_busy_dashers": "Busy riders",
+    "total_outstanding_orders": "Outstanding orders",
+    "est_non_prep_time": "Est. placement + driving time",
+    "estimated_store_to_consumer_driving_duration": "Est. driving time",
+    "estimated_order_place_duration": "Est. order placement time",
+    "store_hist_avg_duration": "Store's past avg. delivery time",
+    "store_hist_delay_rate": "Store's past delay rate",
+    "store_hist_orders": "Store's past orders",
+    "meal_period_dinner": "Dinner period",
+    "meal_period_lunch": "Lunch period",
+    "meal_period_off_peak": "Off-peak period",
+    "hour": "Hour of day",
+    "day_of_week": "Day of week",
+    "is_weekend": "Weekend",
+    "is_peak": "Peak hour",
+    "subtotal": "Order subtotal ($)",
+    "total_items": "Total items",
+    "num_distinct_items": "Distinct items",
+    "avg_item_price": "Avg. item price ($)",
+    "price_range": "Price range ($)",
+    "min_item_price": "Cheapest item price ($)",
+    "max_item_price": "Most expensive item price ($)"
   }
 }
