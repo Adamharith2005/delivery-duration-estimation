@@ -2,7 +2,7 @@
   "duration_model": "XGBoost (tuned)",
   "delay_model": "XGBoost (tuned)",
   "delay_decision_threshold": 0.4816092252731323,
-  "delay_definition_minutes": 55.66666666666666,
+  "delay_definition_minutes": 55.65,
   "features": [
     "total_items",
     "subtotal",

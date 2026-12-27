@@ -1,8 +1,8 @@
 Model,MAE,RMSE,R2,MAE vs baseline
 Baseline (mean),13.91,18.724,-0.015,0.0%
 Linear Regression,11.109,15.495,0.305,20.1%
-Random Forest,10.691,14.931,0.354,23.1%
+Random Forest,10.691,14.936,0.354,23.1%
 XGBoost,10.535,14.744,0.371,24.3%
-LightGBM,10.531,14.743,0.371,24.3%
+LightGBM,10.531,14.738,0.371,24.3%
 XGBoost (tuned),10.569,14.793,0.366,24.0%
-LightGBM (tuned),10.536,14.754,0.37,24.3%
+LightGBM (tuned),10.531,14.745,0.37,24.3%
